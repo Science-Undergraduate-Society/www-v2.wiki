@@ -147,13 +147,3 @@ Two open modes:
 - `hover` — closes when the mouse leaves the popup
 - `click` — stays open until clicking outside
 
----
-
-## Adding events to the calendar
-
-Events appear in the calendar by adding them directly in **Google Calendar** to the SUS calendar. The service account only has read access — it cannot create events.
-
-Make sure to:
-1. Add the event to the correct SUS calendar (not a personal calendar)
-2. Follow the `summary` convention `Event Name (time)` if you want the time displayed
-3. Add structured `key: value` lines in the description for demographic/working group/link metadata
