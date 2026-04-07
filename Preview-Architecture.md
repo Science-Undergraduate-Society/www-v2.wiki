@@ -2,6 +2,8 @@
 
 The preview system lets staff see exactly how a submitted event or initiative will look on the public site before it is approved. It is a two-repo feature: the **internal-update-tool** drives the UI, and **www-v2** owns the rendering page.
 
+The key design decision is that the preview page imports the **same CSS modules** as the live events page rather than duplicating styles. This means any redesign or refactor of the live page is automatically reflected in the preview with no additional work — there is no separate preview stylesheet to keep in sync.
+
 ---
 
 ## Overview
